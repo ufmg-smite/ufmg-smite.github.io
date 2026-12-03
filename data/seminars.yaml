@@ -11,7 +11,7 @@
 
 - date: 2026-11-27
   talks:
-    - speaker: Vinicius Gomes
+    - speaker: Vinicius Gomes and Sophie Tourret
       title: On What Is Wrong with Higher-Order SMT and What We Are Doing to Fix It
       slides: slides/20261127-vinicius-hoccfv.pdf
   papers:
