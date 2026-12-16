@@ -9,6 +9,17 @@
 # Slide files are hosted on the site, in static/slides/, named YYYYMMDD-speaker-topic.pdf
 # (same names as in the group's shared Google Drive folder).
 
+- date: 2026-12-11
+  talks:
+    - speaker: Bruno Andreotti
+      title: The Alethe Toolkit and Format for SMT Proofs
+      slides: slides/20261211-bruno-alethe-toolkit.pdf
+  papers:
+    - title: Parallel SMT Solving via Dynamic Partitioning, Core-Guided Pruning, and Backbone Detection
+      authors: Ilana Shapiro, Sorin Lerner and Nikolaj Bjorner
+      venue: FMCAD 2026
+      url: https://repositum.tuwien.at/bitstream/20.500.12708/230484/1/Shapiro-2026-Parallel%20SMT%20Solving%20via%20Dynamic%20Partitioning%2c%20Core-Guided%20P...-vor.pdf
+
 - date: 2026-11-27
   talks:
     - speaker: Vinicius Gomes and Sophie Tourret
